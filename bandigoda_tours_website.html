@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bandigoda Tours — Sri Lanka Tours & Transfers</title>
+  <meta name="description" content="Bandigoda Tours — Airport transfer, day tours, long tours and custom Sri Lanka itineraries." />
+  <style>
+    :root{--accent:#0b6b4f;--accent-2:#f2b33d;--bg:#fbfbfb;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.5;margin:0;background:var(--bg);color:#111}
+    a{color:inherit;text-decoration:none}
+    header{background:#fff;box-shadow:0 2px 8px rgba(12,12,12,0.06);position:sticky;top:0;z-index:60}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#1aa07b);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav ul{display:flex;gap:14px;align-items:center;margin:0;padding:0;list-style:none}
+    nav a{padding:8px 12px;border-radius:8px;color:#0b3d2b}
+    .cta{background:var(--accent);color:#fff;padding:9px 14px;border-radius:10px}
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;align-items:center;padding:48px 0}
+    .hero-inner{display:flex;flex-direction:column;gap:18px}
+    .hero h1{font-size:28px;margin:0}
+    .hero p{margin:0;color:var(--muted)}
+    .hero-cta{display:flex;gap:12px}
+    .btn{padding:10px 14px;border-radius:10px;border:0;cursor:pointer}
+    .btn-outline{background:#fff;border:1px solid #e6e6e6}
+    .grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .card{background:#fff;padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+    .card h3{margin:0 0 8px 0}
+    /* Tours list */
+    .tours{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .tour-img{height:140px;border-radius:10px;background-size:cover;background-position:center}
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+    /* Reviews */
+    .reviews-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .review{background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+    .stars{color:var(--accent-2);font-weight:700}
+    .small{font-size:13px;color:var(--muted)}
+    /* Contact */
+    footer{padding:28px 0;margin-top:30px;background:linear-gradient(180deg,#fff, #fbfbfb)}
+    .flex{display:flex;gap:16px;align-items:center}
+    /* Responsive */
+    @media(min-width:880px){.hero{grid-template-columns:1fr 420px}.hero h1{font-size:36px}}
+    /* Tiny helpers */
+    .muted{color:var(--muted)}
+    .center{text-align:center}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#f5f5f5;font-size:13px}
+    .hidden{display:none}
+    .input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6}
+    form label{font-size:13px;color:var(--muted);margin-bottom:6px;display:block}
+    .note{font-size:13px;color:#444}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <div style="font-weight:700">Bandigoda Tours</div>
+          <div class="small">Sri Lanka — Tours & Transfers</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#tours">Tours</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta" href="#contact">Book on WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="pill">Explore Sri Lanka</div>
+        <h1>Discover Sri Lanka with Bandigoda Tours</h1>
+        <p>Airport transfers, day tours, long tours and custom itineraries. Personalized service, local drivers and comfortable vehicles.</p>
+        <div class="hero-cta">
+          <button class="btn" onclick="document.location='#tours'">See Tours</button>
+          <button class="btn btn-outline" onclick="document.location='#contact'">Contact Us</button>
+        </div>
+
+        <div class="grid-cards" style="margin-top:8px">
+          <div class="card">
+            <h3>Airport Pickup & Drop</h3>
+            <p class="small">Timely pickups, friendly drivers, meet & greet service at the airport.</p>
+          </div>
+          <div class="card">
+            <h3>Day Tours</h3>
+            <p class="small">Kandy, Sigiriya, Galle, Bentota, Ella and more — one-day excursions tailored to you.</p>
+          </div>
+          <div class="card">
+            <h3>Long Tours</h3>
+            <p class="small">Multi-day cultural, hill-country and beach itineraries across Sri Lanka.</p>
+          </div>
+          <div class="card">
+            <h3>Custom Tours</h3>
+            <p class="small">We create itineraries based on your interests — wildlife, culture, beaches or adventure.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside style="padding:18px">
+        <div class="card center">
+          <div style="height:220px;background-image:url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b23c6a2f2a3b6c6a9b5f0c94f44ae9b');background-size:cover;border-radius:8px"></div>
+          <h3 style="margin-top:12px">Personalized Service</h3>
+          <p class="small">Book private tours, transfers and flexible pickup times. You're in safe hands.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- TOURS -->
+    <section id="tours" style="padding:28px 0">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <div>
+          <h2 style="margin:0">Popular Tours</h2>
+          <div class="small">Day tours and recommended packages</div>
+        </div>
+        <div class="small">Starting from <strong>USD 40</strong> (example)</div>
+      </div>
+
+      <div class="tours">
+        <div class="card">
+          <div class="tour-img" style="background-image:url('https://images.unsplash.com/photo-1505740106531-4243f3831d6b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=746a6d9a7c2b6d8b3c7c0c9a2f8c4e9b')"></div>
+          <h3>Kandy & Temple of the Tooth — Day Tour</h3>
+          <p class="small">Visit the cultural city of Kandy and see the sacred Temple of the Tooth Relic. Duration: 1 day.</p>
+        </div>
+        <div class="card">
+          <div class="tour-img" style="background-image:url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c0?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f2f6c5b8e1f2c6d7a8b9c0d1e2f3a4b')"></div>
+          <h3>Sigiriya & Dambulla — Day Tour</h3>
+          <p class="small">Climb the ancient rock fortress of Sigiriya and visit the Dambulla cave temple. Duration: 1 day.</p>
+        </div>
+        <div class="card">
+          <div class="tour-img" style="background-image:url('https://images.unsplash.com/photo-1508264165352-258a6b1f0b5b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=ad4e9f3b7b6c8d9e1f2a3b4c5d6e7f8a')"></div>
+          <h3>Hill Country & Tea Plantations — 3 Days</h3>
+          <p class="small">Nuwara Eliya, Ella, scenic train rides and tea-factory visits. Duration: 3 days.</p>
+        </div>
+        <div class="card">
+          <div class="tour-img" style="background-image:url('https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2c3b4d5e6f7g8h9i0j1k2l3m4n5o6p')"></div>
+          <h3>South Coast Beaches & Galle — 5 Days</h3>
+          <p class="small">Explore historic Galle Fort, enjoy the beaches of Unawatuna and Mirissa. Duration: 5 days.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" style="padding:18px 0">
+      <h2>Gallery</h2>
+      <div class="small">Photos from around Sri Lanka</div>
+      <div class="gallery" style="margin-top:12px">
+        <img src="https://images.unsplash.com/photo-1508264165352-258a6b1f0b5b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=ad4e9f3b7b6c8d9e1f2a3b4c5d6e7f8a" alt="Sri Lanka">
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c0?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3f2f6c5b8e1f2c6d7a8b9c0d1e2f3a4b" alt="Temple">
+        <img src="https://images.unsplash.com/photo-1505740106531-4243f3831d6b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=746a6d9a7c2b6d8b3c7c0c9a2f8c4e9b" alt="Beach">
+        <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2c3b4d5e6f7g8h9i0j1k2l3m4n5o6p" alt="Galle">
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" style="padding:24px 0">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <h2>What Our Happy Travellers Say</h2>
+          <div class="small">Real feedback from guests who toured with Bandigoda Tours</div>
+        </div>
+        <div class="center">
+          <div class="pill">Average rating</div>
+          <div id="avgRating" style="font-size:18px;font-weight:700;margin-top:6px">⭐ 5.0 / 5</div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px" class="reviews-list" id="reviewsList">
+        <!-- sample reviews inserted by JS -->
+      </div>
+
+      <div style="margin-top:18px" class="card">
+        <h3>Admin / Add a Review</h3>
+        <p class="small">Paste reviews you receive (from WhatsApp or email). Submissions are stored locally in your browser (localStorage) and will remain on this device unless exported.</p>
+        <form id="reviewForm">
+          <label for="name">Name</label>
+          <input id="name" class="input" placeholder="Reviewer name (e.g. John, Anna)" required>
+          <label for="country">Country</label>
+          <input id="country" class="input" placeholder="Country (optional)">
+          <label for="rating">Rating (1-5)</label>
+          <input id="rating" class="input" type="number" min="1" max="5" value="5" required>
+          <label for="message">Message</label>
+          <textarea id="message" rows="3" class="input" placeholder="Short review text" required></textarea>
+          <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+            <button class="btn" type="submit">Add Review</button>
+            <button type="button" class="btn btn-outline" onclick="clearReviews()">Clear All (local)</button>
+          </div>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" style="padding:28px 0">
+      <div style="display:grid;grid-template-columns:1fr;gap:18px">
+        <div class="card">
+          <h2>Contact Bandigoda Tours</h2>
+          <p class="small">Based in Sri Lanka — we create private tours, airport transfers and custom itineraries for visitors.</p>
+
+          <div style="margin-top:10px">
+            <div class="small">Phone / WhatsApp</div>
+            <div style="font-weight:700">+94 7XXXXXXXX</div>
+            <div class="note">Replace the phone/WhatsApp number in the HTML file with your real number where indicated.</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="small">Email</div>
+            <div style="font-weight:700">info@bandigodatours.example</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="small">Location</div>
+            <div>Colombo, Sri Lanka (operating island-wide)</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Send a quick inquiry</h3>
+          <form onsubmit="submitInquiry(event)">
+            <label for="fullname">Full name</label>
+            <input id="fullname" class="input" required>
+            <label for="email">Email</label>
+            <input id="email" class="input" type="email">
+            <label for="message2">Message / Tour request</label>
+            <textarea id="message2" rows="3" class="input" placeholder="Tell us dates, number of people and preferred route" required></textarea>
+            <div style="margin-top:10px"><button class="btn" type="submit">Send Inquiry (email)</button></div>
+            <div id="inquiryNote" class="small muted" style="margin-top:8px"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>© 2025 Bandigoda Tours — All rights reserved</div>
+      <div class="small">Designed for quick deployment. Edit the HTML file to update tours, prices and contact details.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Sample reviews to show on first load
+    const sampleReviews = [
+      {name: 'Emily & James', country: 'UK', rating:5, message:'Bandigoda Tours made our trip unforgettable! Excellent driver and very helpful planning.', date: '2024-12-05'},
+      {name: 'Rajesh', country: 'India', rating:5, message:'Very friendly driver, clean vehicle, and great communication. Highly recommend!', date: '2025-02-14'},
+      {name: 'Anna', country: 'Germany', rating:5, message:'We saw Sigiriya, Kandy, and Ella — all perfectly planned. Thank you for a memorable trip.', date: '2025-04-10'},
+      {name: 'John', country: 'USA', rating:5, message:'Great experience from airport pickup to the final drop. Best service in Sri Lanka!', date: '2025-06-20'}
+    ];
+
+    // persist in localStorage under key 'bandigoda_reviews'
+    function loadReviews(){
+      const raw = localStorage.getItem('bandigoda_reviews');
+      if(raw) return JSON.parse(raw);
+      localStorage.setItem('bandigoda_reviews', JSON.stringify(sampleReviews));
+      return sampleReviews;
+    }
+
+    function saveReviews(arr){ localStorage.setItem('bandigoda_reviews', JSON.stringify(arr)); }
+
+    function renderReviews(){
+      const list = document.getElementById('reviewsList');
+      const reviews = loadReviews();
+      list.innerHTML='';
+      reviews.slice().reverse().forEach(r=>{
+        const div = document.createElement('div'); div.className='review';
+        const stars = '★'.repeat(r.rating) + '☆'.repeat(5-r.rating);
+        div.innerHTML = `<div class=stars>${stars}</div><p style="margin:8px 0">"${escapeHtml(r.message)}"</p><div class=small>— ${escapeHtml(r.name)}${r.country?', '+escapeHtml(r.country):''}${r.date?', '+escapeHtml(r.date):''}</div>`;
+        list.appendChild(div);
+      });
+      updateAvg(reviews);
+    }
+
+    function updateAvg(reviews){
+      if(!reviews || reviews.length===0){ document.getElementById('avgRating').textContent = '—'; return; }
+      const avg = (reviews.reduce((s,r)=>s+(r.rating||0),0)/reviews.length).toFixed(2);
+      document.getElementById('avgRating').textContent = `⭐ ${avg} / 5 (based on ${reviews.length} reviews)`;
+    }
+
+    document.getElementById('reviewForm').addEventListener('submit', e=>{
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const country = document.getElementById('country').value.trim();
+      const rating = parseInt(document.getElementById('rating').value || 5,10);
+      const message = document.getElementById('message').value.trim();
+      if(!name||!message) return alert('Please enter name and message');
+      const reviews = loadReviews();
+      reviews.push({name, country, rating, message, date: new Date().toISOString().slice(0,10)});
+      saveReviews(reviews);
+      renderReviews();
+      e.target.reset();
+    });
+
+    function clearReviews(){ if(confirm('Remove all reviews from this browser?')){ localStorage.removeItem('bandigoda_reviews'); renderReviews(); }}
+
+    function submitInquiry(e){ e.preventDefault();
+      const fullname = document.getElementById('fullname').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message2').value.trim();
+      const note = document.getElementById('inquiryNote');
+      // Since there's no backend, we prepare a mailto link for the business email
+      const businessEmail = 'info@bandigodatours.example'; // change to your real email
+      const subject = encodeURIComponent('Tour inquiry from ' + fullname);
+      const body = encodeURIComponent(message + '\n\nContact email: ' + (email||'not provided'));
+      const mailto = `mailto:${businessEmail}?subject=${subject}&body=${body}`;
+      note.innerHTML = 'Click the link to open your email client: <a href="'+mailto+'">Send Email</a>';
+    }
+
+    function escapeHtml(s){ return String(s).replace(/[&<>"']/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[m]}); }
+
+    // initial render
+    renderReviews();
+  </script>
+</body>
+</html>
